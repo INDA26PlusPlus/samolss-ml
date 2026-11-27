@@ -67,6 +67,8 @@
             buildInputs = with pkgs; [
               python314
               python314Packages.python-mnist
+              python314Packages.numpy
+              python314Packages.matplotlib
             ];
           };
         }
